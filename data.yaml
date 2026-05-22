@@ -1,0 +1,14 @@
+path: ./datasets
+train: images/train
+val: images/val
+test: images/test
+
+nc: 1
+names: ['ambulance']
+
+roboflow:
+  workspace: yolov8-ambulance-detection
+  project: ambulance-detection-idmmt
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/yolov8-ambulance-detection/ambulance-detection-idmmt/dataset/2
